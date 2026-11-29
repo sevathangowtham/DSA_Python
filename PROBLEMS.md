@@ -1,0 +1,26 @@
+Understanding of DSA Complete beggner friendly
+
+  1) whsat is O notation
+  2) how and where to use when
+  3) Cost: time and space complexity, with a "because" sentence
+what is O notation?
+well it say's when we have same problem or code also we have two different computer one took too much of time becauss the ram and computer might be faster we can't compare based on the seconds so we ask the step count.
+
+'if my list get's bigger , how many more stept does my code take'
+
+O which mean let assuem one simple thing just for the remamber purpose.
+i have one magic bucket which does't havve anyone in the world but i have the amazing thing is we can keep that bucket inside the packet too but we can carry as many thing's which we need. so when i put one ball it will become that ball size the same way 'O notation will owrk'. 
+
+## O(1) Constant time 
+```it says im not care about any of the input size``` means it does not depends on input size, even the input is 5 or 5 million , it will move the steps we are mentioning which is one i[1] i = variable.
+
+```even 5 or 20 the list size still O(1) as long as that number never grows when n grows.```
+
+understand about contatin time : let say i have customer of 200 in day one after some day's i will get 1 lahk it as n number of users but i want only one name which im thinking ex: Devid i can follow in two way the one ```i can check box is it there in the bor or not ``` the another way i can use my name to find directly with the pocession. 
+
+here the time complexsity come into picture. 
+if i use for loop it grow as much as my input grows O(n)
+constant time will not do that.O(1)
+
+## example code. 
+
