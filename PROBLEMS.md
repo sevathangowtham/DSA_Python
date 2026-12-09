@@ -22,5 +22,23 @@ here the time complexsity come into picture.
 if i use for loop it grow as much as my input grows O(n)
 constant time will not do that.O(1)
 
-## example code. 
+### example code. 
 
+nums = [10 , 20 ,30 ,35,45]
+print(nums[0])
+
+## O(n): linear time
+
+n = the number of items in the input.
+
+O(n) means the number of steps grows in proportion to n.
+Double the input, double the work.
+
+Analogy: I have 10 student papers and I read each name once.
+10 papers = 10 looks. 20 papers = 20 looks.
+
+Code shape: one loop over the input.
+    for n in nums:
+        print(n)
+
+  

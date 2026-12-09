@@ -8,3 +8,4 @@ print(len(nums))
 nums.append(50)
 first_and_last = nums[0] + nums[-1] # look at the pocession do it insted of cheacking each.
 print(first_and_last)
+
