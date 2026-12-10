@@ -107,3 +107,11 @@ for num in numbers:
         second_largest = num
 
 print("Second largest number:", second_largest)
+
+# problem 10 find the sum of odd number.
+sum_odd =[3, 6, 9, 12, 15, 18]
+total = 0
+for i in sum_odd:
+    if  i % 2 == 1:
+        total += i
+print('sum of odd numbers :',total)
