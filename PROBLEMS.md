@@ -42,3 +42,13 @@ Code shape: one loop over the input.
         print(n)
 
   
+## O(n2) 
+
+imagin we have one list contain = [1,2,3,4,5,6] you have to nun the each item for n time so tht we call it as O(n2) 
+
+O(n^2): a loop inside a loop. Steps = n x n.
+For every item, I look at every item again.
+Inner loop finishes fully before the outer moves on.
+10 items = 100 steps. 1,000 items = 1,000,000 steps.
+Side by side loops = O(n). Inside loops = O(n^2).
+Where: brute force pair problems (Two Sum), "x in list" inside a loop.

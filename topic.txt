@@ -1,0 +1,6 @@
+1: Big O
+2: Python basics
+3: Arrays and searching
+4: Hashing and Two Sum
+5: Two pointers
+6: Sliding window (fixed and variable)
