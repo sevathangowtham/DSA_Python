@@ -27,7 +27,7 @@ print('access the index 2 to till end :', nums[2:])
 print('reverse list', nums[: : -1])
 
 # most DSA question and techniques.
-
+# problem 1 largest number
 p_one = [10 , 50 , 20 , 80,30]
 largest = p_one[0]
 for num in p_one:
@@ -42,3 +42,68 @@ total = 0
 for sum_list in p_two:
     total += sum_list
 print('list of total values:',total)
+
+# basics problem 3 Counting element 
+
+p_three = [1,5,6,89,0,34]
+count = 0
+for i in p_three:
+    count += i 
+print('number of element in the list :',count)
+
+
+# problem 4 reverse the list
+
+p_four = [1,5,6,89,0,34]
+reve = []
+for i in range(len(p_four)  -1 ,-1 ,-1):
+    reve.append(i)
+print(reve)
+
+# question 5 count he even number in the list.
+p_five = [1,3,4,5,6,8,10,12,23,22]
+total = 0
+for i in p_five:
+    if i % 2 == 0:
+        total += 1
+print('number of even number :', total)
+
+# problem 6 find the smallest number
+p_six = [45, 12, 89, 3, 27]
+small = p_six[0]
+for num in p_six:
+   if num < small:
+       small = num
+print(small)
+
+#problem 7 count how many odd values are there in the list. 
+odd_v =[2, 5, 8, 11, 14, 17]
+total = 0
+for num in odd_v :
+    if num % 2 ==1:
+        total +=1 
+print('number of odd number :',total)
+
+# problem 8 calculate the even 
+even_sum =[10, 15, 20, 25, 30]
+sum_even = 0
+for i in even_sum:
+    if  i % 2 ==0:
+        sum_even += i
+print(sum_even)
+
+# problem 9 second largestn
+numbers =[10, 50, 30, 80, 60]
+
+largest = numbers[0]
+second_largest = numbers[0]
+
+for num in numbers:
+    if num > largest:
+        second_largest = largest
+        largest = num
+
+    elif num > second_largest and num != largest:
+        second_largest = num
+
+print("Second largest number:", second_largest)
