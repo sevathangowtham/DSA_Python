@@ -20,5 +20,25 @@ print(numbers)
 
 # list slicing
 # list[start:end]
-num = [5, 10 ,15,20,25] 
-print(num[0:4])
+nums = [5, 10 ,15,20,25] 
+print(nums[0:4])
+print('access the first 3 values :', nums[:3])
+print('access the index 2 to till end :', nums[2:])
+print('reverse list', nums[: : -1])
+
+# most DSA question and techniques.
+
+p_one = [10 , 50 , 20 , 80,30]
+largest = p_one[0]
+for num in p_one:
+    if num > largest:
+        largest = num
+print('largest is ',largest)
+
+# problem 2 calculating a sum
+
+p_two = [10, 50 ,30 ,50,20]
+total = 0
+for sum_list in p_two:
+    total += sum_list
+print('list of total values:',total)
