@@ -135,3 +135,19 @@ for find_high in p_twele :
             if find_low < lowest:
                 lowest = find_low
 print(hight,lowest )
+# problem 13 find the second smalest number.
+numbers = [1, 50, 30, 80, 60]
+
+smallest = float('inf')
+second_smallest = float('inf')
+
+for num in numbers:
+    if num < smallest:
+        second_smallest = smallest
+        smallest = num
+
+    elif num < second_smallest and num != smallest:
+        second_smallest = num
+
+print(second_smallest,smallest)
+
