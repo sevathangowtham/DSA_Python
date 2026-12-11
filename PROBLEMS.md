@@ -52,3 +52,35 @@ Inner loop finishes fully before the outer moves on.
 10 items = 100 steps. 1,000 items = 1,000,000 steps.
 Side by side loops = O(n). Inside loops = O(n^2).
 Where: brute force pair problems (Two Sum), "x in list" inside a loop.
+
+
+## understand the Loop syntax
+
+```for variable in sequence:```
+```
+numbers = [10, 20, 30, 40, 50]
+
+for num in numbers:
+    print(num)
+```
+the whole goal is that insted of printing element using the print statement with help of loop our is make it easy to print as meny number we want start with 0 ... n 
+
+## Understanding range()
+
+sytax :
+```range(start, stop, step)```
+
+start = starting of the number
+
+stop = ending of the boudary
+
+step = how many step that loop shoud take. 
+
+sample code:
+
+i need to print first 10 numarical numbers.
+
+```
+for i in range (1, 10):
+    print(i)
+```

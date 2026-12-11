@@ -164,3 +164,45 @@ for i in p_fortune:
     if i > 0:
         new_list . append (i)
 print(new_list)
+
+#================================================================================
+# Loop concept. 
+print('Looping')
+
+numbers = [1,2,3,4,5,6]
+
+for i in numbers: # loop will run n time based on input size. 
+    print(i)
+
+# how to print the first 10 numarical number 
+
+for i in range(1, 11):
+    print('the number is : ', i)
+
+for i in range(2, 11, 2):
+    print('increase  by 2 ',i)
+
+#reverse 
+for i in range(10 , 0 , -1):
+    print(i)
+
+
+numbers = [10, 20, 30]
+
+for i in range(len(numbers)):
+    print(numbers[i])
+
+#loop problem sloving.
+# problem 1
+# print the number 1 to 20 using for loop.
+
+for i in range (1 , 21):
+    print(i)
+
+#problem 2 print the even number 1 to 50.
+for i in range(1 , 51):
+    if i % 2 == 0:
+        print(i)
+# problem 3 print he reverse order 1 to 20 
+for i in range(10 , 0 ,-1):
+    print(i)
