@@ -216,3 +216,7 @@ print('sum of 1 to 10 :',total)
 #problem 5 multiplication table 5 table. 
 for i in range(1, 11):
     print(f'5 * {i} = {i * 5}')
+
+for i in range (1, 101):
+    if i % 3 == 0 and i % 5 ==0:
+        print(i)
