@@ -125,18 +125,24 @@ for i  in p_leven:
 print('nember of element greate then 20 : ',total)
 
 # problem problem 12 find the highist and lowest.
-p_twele =[35, 12, 78, 4, 56]
-hight = p_twele[0]
+p_twele = [35, 12, 78, 4, 56]
+
+highest = p_twele[0]
 lowest = p_twele[0]
-for find_high in p_twele :
-    if find_high > hight :
-        hight = find_high
-        for find_low in p_twele:
-            if find_low < lowest:
-                lowest = find_low
-print(hight,lowest )
+
+for num in p_twele:
+
+    if num > highest:
+        highest = num
+
+    if num < lowest:
+        lowest = num
+
+print("Highest:", highest)
+print("Lowest:", lowest)
+print(f'finding hight and lowest the lowest is {lowest} and hight {highest}' )
 # problem 13 find the second smalest number.
-numbers = [1, 50, 30, 80, 60]
+numbers = [45, 12, 89, 3, 27]
 
 smallest = float('inf')
 second_smallest = float('inf')
@@ -149,5 +155,12 @@ for num in numbers:
     elif num < second_smallest and num != smallest:
         second_smallest = num
 
-print(second_smallest,smallest)
+print('second smalest is',second_smallest)
 
+#problem 14 create a new list store only positive number's 
+p_fortune = [-5, 10, -2, 8, 0, -9, 15]
+new_list =[]
+for i in p_fortune:
+    if i > 0:
+        new_list . append (i)
+print(new_list)
