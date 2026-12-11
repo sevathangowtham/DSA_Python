@@ -206,3 +206,13 @@ for i in range(1 , 51):
 # problem 3 print he reverse order 1 to 20 
 for i in range(10 , 0 ,-1):
     print(i)
+
+#problem 4231 print the sum of 1 to 10 
+total = 0
+for i in range (1, 11):
+    total += i
+print('sum of 1 to 10 :',total)
+
+#problem 5 multiplication table 5 table. 
+for i in range(1, 11):
+    print(f'5 * {i} = {i * 5}')
