@@ -115,3 +115,23 @@ for i in sum_odd:
     if  i % 2 == 1:
         total += i
 print('sum of odd numbers :',total)
+
+# problem 11 find how many numbers are greate then 20.
+p_leven = [10, 25, 30, 15, 40, 5]
+total = 0
+for i  in p_leven:
+    if i >20 :
+        total +=1 
+print('nember of element greate then 20 : ',total)
+
+# problem problem 12 find the highist and lowest.
+p_twele =[35, 12, 78, 4, 56]
+hight = p_twele[0]
+lowest = p_twele[0]
+for find_high in p_twele :
+    if find_high > hight :
+        hight = find_high
+        for find_low in p_twele:
+            if find_low < lowest:
+                lowest = find_low
+print(hight,lowest )
