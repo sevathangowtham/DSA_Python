@@ -217,6 +217,16 @@ print('sum of 1 to 10 :',total)
 for i in range(1, 11):
     print(f'5 * {i} = {i * 5}')
 
+#level 2
+# problem 6 Print all numbers between 1 and 100 that are divisible by both 3 and 5
 for i in range (1, 101):
     if i % 3 == 0 and i % 5 ==0:
         print(i)
+
+# level 2 problem 2 find the factorial of 5 
+
+#fact = 5 
+result = 1
+for i in range(1,6):
+    result *= i
+print(f'factorial of 5 is {result}')
