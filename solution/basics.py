@@ -230,3 +230,24 @@ result = 1
 for i in range(1,6):
     result *= i
 print(f'factorial of 5 is {result}')
+
+#level 2 problem 3 count numper of degits are in list
+
+n = '123456'
+counts = 0
+for i in n:
+    counts += 1
+print('number of digits :', counts)
+
+# level 2 problem 4 is sum 1 to 50 wher number's are only divisible by 3 
+sum__1_50 = 0
+for i in range(1 , 51):
+    if i % 3 == 0:
+        sum__1_50 += i
+print('sum of divisible by 3 ',sum__1_50)
+
+# level 2 problem 5 pattern
+for i in range(1, 6):
+    for j in range(1 , i+1):
+        print(j, end= '')
+    print('')
