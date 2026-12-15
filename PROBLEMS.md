@@ -84,3 +84,39 @@ i need to print first 10 numarical numbers.
 for i in range (1, 10):
     print(i)
 ```
+
+for loop done 
+
+now level 2 which is nested loop 
+nested loop is nothing but one loop inside another loop.
+
+example :
+```
+for i in range(1, 5):
+    for j in range (1,4):
+        print(i, j)
+```
+i = the is outer loop 
+j = is inner loop
+
+simple think's to keep 
+every single iteration of outer loop the inner loop complete the all the iteration 
+i = 5 
+j = 6 
+
+outer         inner output
+1               1     1 1
+1               2     1 2
+1               3     1 3
+1               4     1 4
+1               5     1 5
+
+it will continue till outer loop end.
+
+## coding patter with nested loop
+```
+for i in range(1 , 5):
+    for j in range (1 ,5):
+        print('*' , end= '')
+    print('')
+```
