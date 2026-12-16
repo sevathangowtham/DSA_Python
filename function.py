@@ -22,3 +22,37 @@ def add(a ,b):
 
     print('sum of two number is :', a + b)
 print(add(5,3))
+
+#find sqqare 
+def square(a):
+    print('square of : ', a * a)
+print(square(5))
+print(square(8))
+
+# find the even number
+def is_even(num):
+    if num % 2 ==0:
+        print(f'{num} is even number')
+print(is_even(2))
+
+# look the lokel and globle variable
+
+# Localvariable we can use only inside the function and acess too inside the function.
+# globlevariable = it's out side of the function and we can use where ever we want them 
+
+#Local variable
+def calculate():
+    number = 100
+    print(number)
+
+calculate()
+
+# globle variable
+
+number = 100
+
+def calculate():
+    print(number)
+
+calculate()
+print(number)
