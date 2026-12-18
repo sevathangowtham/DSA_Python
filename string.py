@@ -58,3 +58,12 @@ for i in word.lower():
     if i in vowels:
         count += 1
 print('Number of Vowels',count)
+
+# String Method 
+"""
+1. strip()
+2. lower and upper
+3. find()
+4. split()
+5. join()
+6. replace()"""
