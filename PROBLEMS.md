@@ -120,3 +120,52 @@ for i in range(1 , 5):
         print('*' , end= '')
     print('')
 ```
+
+## Python String 
+
+understand ```string``` is sequence of charecter  enclosed insde the quotes.
+```
+name = "Gowtham"
+city = 'Bangalore'
+message = "Hello World"
+```
+
+these are all string  where we can use ('') single quots or ("") dobul quots 
+
+### understanding of string indexing .
+```word = 'PYTHON' ```
+ P    Y   T   H  O   N 
+ 0    1   2   3  4   5
+ P    Y   T   H  O   N 
+ -6   -5 -4   -3 -2  -1
+
+ ### 2. String slicing
+
+ slicingmeans extracting part of the text 
+
+``` word [start : stop]```
+sample code 
+```
+word = "PYTHON"
+
+print(word[0:3])
+print(word[2:5])
+print(word[1:4])
+```
+
+### 3. String length
+
+the len() count number of charecter 
+like 
+
+i have HELLO we count them using len
+word = 'HELLO'
+print(len(word))
+= 5
+
+### 4. String traversal using loops 
+we can accesss ever charecter using for
+
+word = 'python'
+for i in word :
+    print(i)

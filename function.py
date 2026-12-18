@@ -71,3 +71,34 @@ print(student('maxy', 'Artificial intelligence'))
 def calculate_bill(price = 103.6 , quantity = 5):
     return price * quantity
 print('Total bill is :',calculate_bill())
+
+# Level 2: Local and global variables
+# Local variable
+#create a function called calculate inside the function create variable nmber and print outside teh function
+
+def calculate():
+    number = 50
+    print(number)
+print(calculate())
+
+#Global variable
+
+score = 100
+def update_score():
+    score =200
+    print(score)
+print(update_score())
+
+# leve 3 function calling other function 
+# Create a two function one shod return addtion and multiplication 
+
+def add(a , b):
+    print('sum of a and b is :', a + b)
+
+def multiplicataion(a,b):
+    print('multiplication of two number :', a * b)
+
+print(add(10,20))
+print(multiplicataion(5,5))
+
+#Three functions together
