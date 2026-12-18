@@ -56,3 +56,18 @@ def calculate():
 
 calculate()
 print(number)
+
+# Level 1: Default arguments
+# create a function called student and two argument with name and course
+
+def student(name , course = 'Data Science'):
+    print(f'name is {name} and course is {course}')
+
+print(student('Gowtham'))
+print(student('maxy', 'Artificial intelligence'))
+
+#problem 2
+#Default values in calculations create calculate bill
+def calculate_bill(price = 103.6 , quantity = 5):
+    return price * quantity
+print('Total bill is :',calculate_bill())
