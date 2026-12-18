@@ -169,3 +169,15 @@ we can accesss ever charecter using for
 word = 'python'
 for i in word :
     print(i)
+
+### 5. Strings are immutable
+
+sting are immutable which means we can not change directly existing charecter inside the string 
+
+if ty 
+
+word = 'Hello'
+
+word[3]  'j'
+
+it says typeERROR
