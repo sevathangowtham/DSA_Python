@@ -181,3 +181,32 @@ word = 'Hello'
 word[3]  'j'
 
 it says typeERROR
+
+
+### string method 
+
+1. upper() and lower()
+2. strip()
+3. replace()
+4. find()
+5. count()
+6. split()
+7. join()
+8. startswith() and endswith()
+
+## Python Dictionaries.
+
+dictionary will store the data key-per
+student = {
+    'name': 'Gowtham',
+    'age': 21,
+    'course': 'Data Science',
+    'score': 90
+}
+
+key    values
+name    Hantany
+age      35
+coruse  Physics    
+score    90
+
