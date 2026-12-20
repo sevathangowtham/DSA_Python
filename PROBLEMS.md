@@ -210,3 +210,23 @@ age      35
 coruse  Physics    
 score    90
 
+### Next concept: Dictionary traversal
+
+student = {
+    'Name': 'David',
+    'Age': 29,
+    'Course': 'Artist'
+}
+
+### 1. Access keys
+for key in student:
+    print(key)
+
+### 2. Access values
+for value in student.values():
+    print(value)
+
+### 3. Access both keys and values
+for key, value in student.items():
+    print(key, value)
+
