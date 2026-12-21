@@ -23,7 +23,7 @@ print(my_final)"""
 
 #print(count)
 
-count = 0
+"""count = 0
 #final = 0
 s = "Hello orld"
 for i in range(len(s) -1 ,-1 ,-1):#
@@ -31,4 +31,18 @@ for i in range(len(s) -1 ,-1 ,-1):#
         break
     else :
         count += 1
-print(count)
+print(count)"""
+
+"""pal = '121'
+frant =[]
+back = []
+
+for i in pal:
+    frant .append(i)
+for j in range(len(pal)-1,-1,-1):
+    back.append(pal[j])
+if frant == back:
+    print('true')
+else:
+    print('false')"""
+
