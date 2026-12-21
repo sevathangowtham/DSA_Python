@@ -1,2 +1,7 @@
- 1	Fizz Buzz – 412	Loops, conditions	Easy Link :```https://leetcode.com/problems/fizz-buzz/?utm_source=chatgpt.com```
+ 1.	Fizz Buzz – 412	Loops, conditions	Easy Link :```https://leetcode.com/problems/fizz-buzz/?utm_source=chatgpt.com```
  
+ 2. 485. Max Consecutive Ones                   ```link : https://leetcode.com/problems/max-consecutive-ones/description/?utm_source=chatgpt.com```
+
+3. 58. Length of Last Word  link :``` https://leetcode.com/problems/length-of-last-word/description/?utm_source=chatgpt.com```
+
+

@@ -1,0 +1,45 @@
+
+#Fizz Buzz – 412	Loops, conditions
+class Solution(object):
+    def fizzBuzz(self, n):
+        result = []
+        for i in range(1 ,n +1):
+            if i % 3 ==0 and i % 5 ==0:
+                result.append('FizzBuzz')
+            elif i % 3 ==0:
+                result .append('Fizz')
+            elif i % 5 == 0:
+                result .append('Buzz')
+            
+            else :
+                result.append(str(i))
+        return result
+
+#485. Max Consecutive Ones 
+class Solution(object):
+    def findMaxConsecutiveOnes(self, nums):
+        count = 0
+        my_final = 0 
+        for i in nums:
+            if i == 1 :
+                count += i
+                if count > my_final:
+                    my_final = count
+            elif i == 0:
+                count = 0
+
+        return my_final        
+
+# 58. Length of Last Word
+class Solution(object):
+    def lengthOfLastWord(self, s):
+        count =0
+        for i in range(len(s) -1 ,-1 ,-1):
+            if s[i]== ' ':
+                if count > 0:
+                    break
+                
+            else :
+                count += 1
+        return count
+        

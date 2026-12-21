@@ -1,4 +1,4 @@
-def fizzBuzz(n):
+"""def fizzBuzz(n):
     result = []
     for i in range(1, n+1):
         if i % 3 == 0 and i % 5 == 0:
@@ -7,4 +7,28 @@ def fizzBuzz(n):
             result.append(str(i))
     return result
 
-print(fizzBuzz(100))
+print(fizzBuzz(100))    """
+
+nums = [1,1,1,0,1,1]
+"""count = 0
+my_final = 0 
+for i in nums:
+    if i == 1 :
+        count += i
+        if count > my_final:
+            my_final = count
+    elif i == 0:
+        count = 0
+print(my_final)"""
+
+#print(count)
+
+count = 0
+#final = 0
+s = "Hello orld"
+for i in range(len(s) -1 ,-1 ,-1):#
+    if s[i]== ' ':
+        break
+    else :
+        count += 1
+print(count)
