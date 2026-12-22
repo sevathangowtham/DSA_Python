@@ -59,3 +59,17 @@ class Solution(object):
             right -= 1
 
         return True
+
+# remove the element 
+
+class Solution(object):
+    def removeElement(sef, nums, val):
+        k = 0 
+        for i in range(len(nums)):
+            if nums[i ] != val :
+                
+                nums[k] = nums[i]
+                k +=1
+                
+
+        return k  

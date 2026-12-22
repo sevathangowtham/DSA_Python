@@ -46,3 +46,12 @@ if frant == back:
 else:
     print('false')"""
 
+def removeElement( nums, val):
+        k = 0 
+        for i in range(len(nums)):
+            if nums[i ] != val :
+                k +=1
+                
+
+        return k    
+print(removeElement([3,2,2,3,7,3,2,5], 2))
