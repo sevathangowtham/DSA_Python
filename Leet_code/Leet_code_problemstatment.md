@@ -5,3 +5,7 @@
 3. 58. Length of Last Word  link :``` https://leetcode.com/problems/length-of-last-word/description/?utm_source=chatgpt.com```
 
 4. 9. Palindrome Number    link :``` https://leetcode.com/problems/palindrome-number/?utm_source=chatgpt.com```
+
+5.  27. Remove Element    link : ```https://leetcode.com/problems/remove-element/?utm_source=chatgpt.com```
+
+6. Valid Palindrome (125)    link :```https://leetcode.com/problems/valid-palindrome/?utm_source=chatgpt.com```

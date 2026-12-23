@@ -73,3 +73,23 @@ class Solution(object):
                 
 
         return k  
+
+#valid palindrom 
+
+class Solution(object):
+    def isPalindrome(self, s):
+        left = []
+        right = []
+
+        for front in s.lower():
+            if front.isalnum():
+                left.append(front)
+
+        for back in range(len(s) - 1, -1, -1):
+            if s[back].isalnum():
+                right.append(s[back].lower())
+
+        if left != right:
+            return False
+        else:
+            return True
