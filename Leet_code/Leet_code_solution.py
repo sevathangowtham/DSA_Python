@@ -105,3 +105,20 @@ class Solution:
                 return True
             seen.add(num)
         return False
+
+## 121 – Best Time to Buy and Sell Stock
+class Solution(object):
+    def maxProfit(self, prices):
+        minimum_price = prices[0]
+        max_profit = 0
+
+        for i in range(1, len(prices)):
+            if prices[i] < minimum_price:
+                minimum_price = prices[i]
+
+            profit = prices[i] - minimum_price
+
+            if profit > max_profit:
+                max_profit = profit
+
+        return max_profit

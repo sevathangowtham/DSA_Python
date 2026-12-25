@@ -150,3 +150,17 @@ for i in range(len(nums)):
     if nums[i] <min_val:
         min_val = nums[i]
 print(max_val,min_val)
+
+#Count positive, negative and zero values
+nums = [10, -5, 0, 20, -3, 0, 8, -1]
+positive = 0
+negative = 0
+zero_val = 0
+for i in range(len(nums)):
+    if nums[i] > 0 :
+        positive += 1
+    elif nums[i] < 0:
+        negative += 1
+    else:
+        zero_val += 1
+print(f'positive :{positive} ,negative :{negative}, zeros: {zero_val} ')
