@@ -121,3 +121,32 @@ for i in range(len(nums)):
     if nums[i] % 2 == 0:
         sum_even += nums[i]
 print('sum of even nimber ', sum_even)
+
+# sum of odd number 
+
+nums = [12, 45, 8, 67, 23, 90, 34]
+sum_odd = 0
+
+for i in range(len(nums)):
+    if nums[i] % 2 == 1:
+        sum_odd += nums[i]
+print('sum of even nimber ', sum_odd)
+
+#Count numbers greater than 30
+nums = [12, 45, 8, 67, 23, 90, 34]
+count = 0
+for i in nums:
+    if i >30:
+        count += 1
+print(count)
+
+#Largest aand smalest number 
+nums = [12, 45, 8, 67, 23, 90, 34]
+max_val =nums[0]
+min_val =nums[0]
+for i in range(len(nums)):
+    if nums[i] > max_val:
+        max_val = nums[i]
+    if nums[i] <min_val:
+        min_val = nums[i]
+print(max_val,min_val)
