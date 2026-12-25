@@ -75,4 +75,49 @@ count = 0
 for i in range(len(nums)):
     if nums[i] == target :
         count += 1
-print(f'total accurrent of {target}', count)
+print(f'total accurrent of {target} is', count)
+
+#Find all occurrences of a target.
+nums = [10, 20, 30, 20, 40, 20]
+target = 20
+indexes = []
+for i in range(len(nums)):
+    if nums[i] == target:
+       indexes.append(i)
+print(indexes)
+
+#Find all values greater than a target
+nums = [12, 45, 8, 67, 23, 90, 34]
+target = 30
+greate_30 = []
+for i in range(len(nums)):
+    if nums[i] > target:
+        greate_30.append(nums[i])
+print(greate_30)
+
+#Filter even numbers
+
+nums = [12, 45, 8, 67, 23, 90, 34]
+even_no = []
+for i in range(len(nums)):
+    if nums[i] % 2 == 0:
+        even_no.append(nums[i])
+print(even_no)
+
+
+# odd number 
+nums = [12, 45, 8, 67, 23, 90, 34]
+odd_no = []
+for i in range(len(nums)):
+    if nums[i] % 2 == 1:
+        odd_no.append(nums[i])
+print(odd_no)
+
+#Sum of even numbers
+nums = [12, 45, 8, 67, 23, 90, 34]
+sum_even = 0
+
+for i in range(len(nums)):
+    if nums[i] % 2 == 0:
+        sum_even += nums[i]
+print('sum of even nimber ', sum_even)
