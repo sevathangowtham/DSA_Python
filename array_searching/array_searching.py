@@ -17,7 +17,7 @@ for i in range (len(nums)):
 nums = [12, 25, 37, 48, 59, 64]
 target = 48
 
-found = False
+found = False 
 
 for i in range(len(nums)):
     if nums[i] == target:
@@ -26,3 +26,35 @@ for i in range(len(nums)):
 
 if found == False:
     print("Not found!")
+
+#Running Best (Finding Maximum and Minimum).
+nums = [12, 45, 23, 67, 34]
+maximum = nums[0]
+for i in range(len(nums)):
+    if nums[i] > maximum:
+        maximum = nums[i]
+print('larget element is :', maximum)
+
+# find the smallest value 
+
+nums = [45, 12, 78, 23, 9, 56]
+minimum = nums[0]
+for i in range(len(nums)):
+    if nums[i] < minimum:
+        minimum = nums[i]
+print('the malest valus is : ', minimum)
+
+# findthe second largest 
+nums = [45, 12, 78, 23, 9, 56]
+largest = nums[0]
+second_lagest = None
+for i in range(len(nums)):
+    current = nums[i]
+    if current > largest:
+        second_lagest = largest
+        largest = current
+    elif second_lagest is None or current > second_lagest:
+        if current != largest:
+            second_lagest = current
+print('largest :', largest)
+print('Second Largest :', second_lagest)
