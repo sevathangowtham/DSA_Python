@@ -11,3 +11,6 @@
 6. Valid Palindrome (125)    link :```https://leetcode.com/problems/valid-palindrome/?utm_source=chatgpt.com```
 
 7. 217. Contains Duplicate  link :```https://leetcode.com/problems/contains-duplicate/description/?utm_source=chatgpt.com```
+
+8. 121 – Best Time to Buy and Sell Stock   link:``` https://leetcode.com/problems/best-time-to-buy-and-sell-stock/?utm_source=chatgpt.com```
+
