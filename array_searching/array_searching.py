@@ -58,3 +58,21 @@ for i in range(len(nums)):
             second_lagest = current
 print('largest :', largest)
 print('Second Largest :', second_lagest)
+
+# find first occurrence of given list 
+nums = [10, 20, 30, 20, 40, 20]
+target = 20
+for i in range(len(nums)):
+    if nums[i] == target :
+        print('the first occerrence is :', i)
+
+        break
+
+# count the occurrence 
+nums = [10, 20, 30, 20, 40, 20, 50]
+target = 20
+count = 0
+for i in range(len(nums)):
+    if nums[i] == target :
+        count += 1
+print(f'total accurrent of {target}', count)

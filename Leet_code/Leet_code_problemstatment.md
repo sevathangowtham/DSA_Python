@@ -9,3 +9,5 @@
 5.  27. Remove Element    link : ```https://leetcode.com/problems/remove-element/?utm_source=chatgpt.com```
 
 6. Valid Palindrome (125)    link :```https://leetcode.com/problems/valid-palindrome/?utm_source=chatgpt.com```
+
+7. 217. Contains Duplicate  link :```https://leetcode.com/problems/contains-duplicate/description/?utm_source=chatgpt.com```
