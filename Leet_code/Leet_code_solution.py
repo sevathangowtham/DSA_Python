@@ -122,3 +122,41 @@ class Solution(object):
                 max_profit = profit
 
         return max_profit
+
+# Two Sum 
+
+class Solution(object):
+    def twoSum(self, nums, target):
+        seen = {}
+        for i in range(len(nums)):
+            current = nums[i]
+            needed = target - current
+            if needed in seen:
+                return [seen[needed],i]
+            else:
+                seen[current] = i 
+
+# LeetCode 242 – Valid Anagram
+class Solution(object):
+    def isAnagram(self, s, t):
+        if len(s) != len(t):
+            return False
+
+        count = {}
+
+        for i in s:
+            if i in count:
+                count[i] = count[i] + 1
+            else:
+                count[i] = 1
+
+        for j in t:
+            if j not in count:
+                return False
+
+            if count[j] == 0:
+                return False
+
+            count[j] = count[j] - 1
+
+        return True

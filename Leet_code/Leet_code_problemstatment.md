@@ -14,3 +14,6 @@
 
 8. 121 – Best Time to Buy and Sell Stock   link:``` https://leetcode.com/problems/best-time-to-buy-and-sell-stock/?utm_source=chatgpt.com```
 
+1. Two Sum           link : ```https://leetcode.com/problems/two-sum/description/```
+
+LeetCode 242 – Valid Anagram link : ```https://leetcode.com/problems/valid-anagram/```

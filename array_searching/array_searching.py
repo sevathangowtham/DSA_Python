@@ -164,3 +164,42 @@ for i in range(len(nums)):
     else:
         zero_val += 1
 print(f'positive :{positive} ,negative :{negative}, zeros: {zero_val} ')
+
+#  find the second smalest number 
+nums = [45, 12, 78, 23, 9, 56]
+smalest = nums[0]
+second_smal = None
+for i in range(len(nums)):
+    current = nums[i]
+    if current < smalest:
+        second_smal = smalest
+        smalest = current
+    elif second_smal is None or current < second_smal:
+        if current != smalest:
+            second_smal = current
+print('largest :', smalest)
+print('Second Largest :', second_smal)
+
+#find the 3rd smalest number 
+nums = [45, 12, 78, 23, 9, 56, 12]
+
+smalest = nums[0]
+second_smal = None
+third_smal = None
+
+for i in range(len(nums)):
+    current = nums[i]
+    
+    if current < smalest:
+        third_smal = second_smal
+        second_smal = smalest
+        smalest = current
+    elif current != smalest and (second_smal is None or current < second_smal):
+        third_smal = second_smal
+        second_smal = current
+    elif current != smalest and current != second_smal and (third_smal is None or current < third_smal):
+        third_smal = current
+
+print('Smallest :', smalest)
+print('Second Smallest :', second_smal)
+print('Third Smallest :', third_smal)

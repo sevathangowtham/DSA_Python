@@ -29,4 +29,21 @@ target = 30
 for i in range (len(nums)):
     if nums[i] == target:
         print('the target is :', i)
-  ```      
+  ``` 
+  ## hashing 
+
+### understand the hashing?
+hasing is techniques that store the information so that we can find or check quickly.
+for example: 
+i want to find the suttern books id i don't have any idea it take a time to find them but in this case the hasing help ***catalogue number ***  that number will helps us locat quickly.
+
+
+## Where does hashing work?
+```
+Problem	                  Why hashing helps
+Duplicate detection	        Remember previously seen values
+Frequency counting	        Count how often values appear
+Two Sum	                    Remember values while searching for a pair
+Checking existence	        Quickly check whether a value is stored
+Grouping data	            Group values using common keys
+```
