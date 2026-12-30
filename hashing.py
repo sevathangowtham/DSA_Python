@@ -98,3 +98,13 @@ for j in arr2:  # Changed arr1 to arr2
 
 else:
     print(True)
+
+
+# Covered 
+'''
+1. Duplicate detection.
+2. Frequency counting.
+3. Two Sum.
+4. First non-repeating element.
+5. Comparing frequencies between two arrays.
+'''
